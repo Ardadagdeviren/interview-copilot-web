@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interview Copilot · Mülakatta canlı çeviri ve cevap önerisi</title>
+  <meta name="description" content="Online mülakatta soruları canlı dinler, Türkçeye çevirir ve profiline göre cevap önerir. macOS için açık kaynak masaüstü uygulaması.">
+  <meta property="og:title" content="Interview Copilot">
+  <meta property="og:description" content="Mülakatta canlı Türkçe altyazı ve profiline göre cevap önerisi. macOS, açık kaynak.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#">
+        <img src="favicon.svg" alt="" width="26" height="26">
+        Interview Copilot
+      </a>
+      <nav class="nav__links">
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#kurulum">Kurulum</a>
+        <a class="button button--ghost" href="https://github.com/Ardadagdeviren/interview-copilot">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero__text">
+        <p class="eyebrow">macOS · Açık kaynak</p>
+        <h1>Mülakatta yanında bir copilot.</h1>
+        <p class="lead">Karşı tarafın sorusunu canlı dinler, Türkçeye çevirir ve profiline göre cevap önerir.</p>
+        <div class="actions">
+          <a class="button button--primary" href="https://github.com/Ardadagdeviren/interview-copilot/releases/latest">macOS için indir</a>
+          <a class="button button--ghost" href="https://github.com/Ardadagdeviren/interview-copilot">Kaynak kodu</a>
+        </div>
+        <p class="meta">macOS 13+ · Apple Silicon · MIT lisansı</p>
+      </div>
+
+      <div class="demo" aria-label="Copilot penceresinden örnek görünüm">
+        <div class="demo__bar">
+          <span class="dot dot--live"></span>
+          <span>Mülakat sürüyor</span>
+          <span class="demo__sources">Mikrofon · Sistem sesi</span>
+        </div>
+        <div class="demo__line">
+          <span class="who">Mülakatçı</span>
+          <p class="src">Can you tell me about a time you had to meet a tight deadline?</p>
+          <p class="tr">Sıkı bir teslim tarihine yetişmen gereken bir zamanı anlatır mısın?</p>
+        </div>
+        <div class="demo__answer">
+          <div class="demo__answer-head">
+            <span>Cevap önerisi</span>
+            <kbd>Space</kbd>
+          </div>
+          <p>Sure. At a 33-hour hackathon our team had to ship a working game from scratch. I split the work into small playable milestones, so we always had something to demo<span class="caret"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ozellikler" class="section wrap">
+      <h2>Neler yapıyor</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Çift ses kaynağı</h3>
+          <p>Mikrofonu ve sistem sesini ayrı ayrı dinler. Biri koparsa kalanla devam eder.</p>
+        </article>
+        <article class="card">
+          <h3>Canlı Türkçe altyazı</h3>
+          <p>Karşı tarafın her cümlesi anında yazıya dökülür ve Türkçeye çevrilir.</p>
+        </article>
+        <article class="card">
+          <h3>Tek tuşla cevap</h3>
+          <p><kbd>Space</kbd> ya da başka uygulama öndeyken <kbd>⌘⇧Space</kbd>. Cevap kelime kelime akar, son 5 cevap saklanır.</p>
+        </article>
+        <article class="card">
+          <h3>Otomatik cevap</h3>
+          <p>Mülakatçı soruyu bitirip susunca cevap kendiliğinden gelir.</p>
+        </article>
+        <article class="card">
+          <h3>Profiller</h3>
+          <p>Her başvuru için ayrı özgeçmiş ve hedef. Mülakat sırasında değiştirilebilir.</p>
+        </article>
+        <article class="card">
+          <h3>Sesli deneme mülakatı</h3>
+          <p>Şirketi, ilanı ve tarzı ayarlanan bir mülakatçıyla prova yap. Takip sorusu sorar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <h2>Üç adımda</h2>
+      <ol class="steps">
+        <li><span>1</span><div><h3>Profilini oluştur</h3><p>Özgeçmişini, pozisyonu ve ilanı gir.</p></div></li>
+        <li><span>2</span><div><h3>Copilot'u aç</h3><p>Görüşmeyi başlat, saydam pencere üstte durur.</p></div></li>
+        <li><span>3</span><div><h3>Soruyu dinle</h3><p>Altyazıyı oku, cevap önerisini <kbd>Space</kbd> ile al.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="kurulum" class="section wrap">
+      <h2>Kurulum</h2>
+      <div class="install">
+        <div class="install__col">
+          <h3>Hazır uygulama</h3>
+          <ol class="list">
+            <li><a href="https://github.com/Ardadagdeviren/interview-copilot/releases/latest">Releases</a> sayfasından indir, Uygulamalar klasörüne taşı.</li>
+            <li>İlk açılışta sağ tık → <strong>Aç</strong>. Uygulama geliştirici sertifikasıyla imzalı değil.</li>
+            <li>Mikrofon iznini ver. Sistem sesi için: Sistem Ayarları → Gizlilik ve Güvenlik → Ekran ve Sistem Sesi Kaydı.</li>
+            <li>Anahtarları aşağıdaki dosyaya yaz ve uygulamayı yeniden aç.</li>
+          </ol>
+          <div class="code">
+            <button class="copy" type="button">Kopyala</button>
+            <pre><code>~/Library/Application Support/Interview Copilot/.env</code></pre>
+          </div>
+        </div>
+        <div class="install__col">
+          <h3>Kaynaktan çalıştır</h3>
+          <p class="note">Gerekenler: <a href="https://docs.astral.sh/uv/">uv</a>, Node.js 20+, Deepgram anahtarı, yerelde çalışan EasyCLIProxyAPI.</p>
+          <div class="code">
+            <button class="copy" type="button">Kopyala</button>
+            <pre><code>git clone https://github.com/Ardadagdeviren/interview-copilot.git
+cd interview-copilot && cp .env.example .env
+cd backend && uv sync && cd ../desktop
+npm install && npm run dev</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="privacy">
+        <h2>Verilerin sende</h2>
+        <p>Profiller, mülakatçılar ve ayarlar bilgisayarındaki SQLite dosyasında durur. Ses yazıya dökülmek için Deepgram'a, metin cevap için kendi anahtarınla dil modeline gider. Arada başka sunucu yok.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>MIT lisansı · <a href="https://github.com/Ardadagdeviren">Arda Dağdeviren</a></span>
+      <a href="https://github.com/Ardadagdeviren/interview-copilot/issues">Hata bildir</a>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.copy').forEach((button) => {
+      button.addEventListener('click', async () => {
+        const text = button.nextElementSibling.textContent
+        try {
+          await navigator.clipboard.writeText(text)
+          button.textContent = 'Kopyalandı'
+        } catch {
+          button.textContent = 'Kopyalanamadı'
+        }
+        setTimeout(() => { button.textContent = 'Kopyala' }, 1500)
+      })
+    })
+  </script>
+</body>
+</html>
